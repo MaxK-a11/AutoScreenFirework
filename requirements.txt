@@ -1,0 +1,9 @@
+# 烟花动画定时器
+# 本程序使用 Python 内置库 tkinter，无需安装额外依赖
+# 
+# 只需要：
+# - Python 3.7+
+# - Windows 10/11
+#
+# 可选（用于创建图标和快捷方式）：
+# - pillow (pip install pillow)
